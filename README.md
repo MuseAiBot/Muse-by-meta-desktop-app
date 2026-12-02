@@ -6,6 +6,12 @@
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
+## Screenshots
+
+![social-image](assets/images/social-image.webp)
+
+![social-image](landing/portfolio/assets/images/social-image.webp)
+
 
 ---
 
