@@ -15,7 +15,7 @@
     "check:portfolio": "python3 -c \"from pathlib import Path; r=Path('landing/portfolio'); assert all((r/x).is_file() for x in ['index.html','support.html','404.html','assets/css/main.css','assets/js/app.js']); print('portfolio routes ok')\""
   },
   "devDependencies": {
-    "electron": "^33.0.0",
+    "electron": "^42.11.16",
     "electron-builder": "^25.0.0",
     "electron-updater": "^6.0.0",
     "electron-store": "^10.0.0",
