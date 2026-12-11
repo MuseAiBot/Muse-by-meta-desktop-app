@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-by-meta-desktop-app&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-by-meta-desktop-app banner" />
 # Muse-by-meta-desktop-app
+
+![Muse-by-meta-desktop-app](assets/hero.svg)
 > Muse Desktop + fedpromptly Portfolio - a single merged project: the Electron desktop wrapper for Muse, the marketing and download site, and the fedpromptly portfolio pages.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)

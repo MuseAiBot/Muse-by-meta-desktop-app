@@ -1,1 +1,17 @@
-# Please provide a clear title and enough context to reproduce or evaluate the request.
+---
+name: Bug report
+about: Something in Muse-by-meta-desktop-app is wrong or unclear
+title: ""
+labels: bug
+assignees: ""
+---
+
+## What is wrong
+
+## Where
+
+- File and section:
+
+## What should it say instead
+
+## What you tested, if anything
