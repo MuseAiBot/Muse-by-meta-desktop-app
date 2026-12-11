@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-by-meta-desktop-app, please cite it as below."
+type: software
+title: Muse-by-meta-desktop-app
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Desktop + fedpromptly Portfolio - a single merged project: the Electron desktop wrapper for Muse, the marketing and download site, and the fedpromptly portfolio pages."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-by-meta-desktop-app"
+url: "https://museaibot.github.io/Muse-by-meta-desktop-app/"
+license: MIT
+keywords:
+  - desktop
+  - electron
+  - fedpromptly
+  - muse-ai
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
