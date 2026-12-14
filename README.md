@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-by-meta-desktop-app&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-by-meta-desktop-app banner" />
+
 # Muse-by-meta-desktop-app
 
 ![Muse-by-meta-desktop-app](assets/hero.svg)
